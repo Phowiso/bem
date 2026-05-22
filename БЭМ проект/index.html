@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Ace Casino — Главная</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page">
+  <!-- 
+    Методология БЭМ:
+    header — блок
+    header__container, header__logo, header__nav — элементы блока
+    nav__link--active — модификатор активной ссылки
+  -->
+  <header class="header">
+    <div class="header__container">
+      <a class="header__logo" href="index.html">Royal Ace</a>
+
+      <nav class="header__nav nav">
+        <a class="nav__link nav__link--active" href="index.html">Главная</a>
+        <a class="nav__link" href="games.html">Игры</a>
+        <a class="nav__link" href="bonuses.html">Бонусы</a>
+      </nav>
+
+      <a class="header__button button button--small" href="bonuses.html">18+</a>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Экран 1: главный промо-блок. Минимальная высота 100vh для выполнения требования о прокрутке -->
+    <section class="hero section section--screen">
+      <div class="hero__content">
+        <p class="hero__label">Демо-сайт казино</p>
+        <h1 class="hero__title">Royal Ace Casino</h1>
+        <p class="hero__text">
+          Атмосферный многостраничный сайт в стиле казино, созданный с применением методологии БЭМ.
+          Все элементы являются учебным примером и не связаны с реальными денежными ставками.
+        </p>
+
+        <div class="hero__actions">
+          <a class="button" href="games.html">Смотреть игры</a>
+          <a class="button button--ghost" href="#about">Подробнее</a>
+        </div>
+      </div>
+
+      <div class="hero__card casino-card">
+        <div class="casino-card__top">
+          <span class="casino-card__symbol">♠</span>
+          <span class="casino-card__symbol">A</span>
+        </div>
+        <div class="casino-card__center">ROYAL ACE</div>
+        <div class="casino-card__bottom">
+          <span class="casino-card__symbol">A</span>
+          <span class="casino-card__symbol">♠</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Экран 2: карточки игр -->
+    <section class="games-preview section section--screen" id="about">
+      <div class="section__header">
+        <p class="section__label">Раздел сайта</p>
+        <h2 class="section__title">Популярные демо-игры</h2>
+        <p class="section__text">
+          В блоке ниже используются самостоятельные БЭМ-блоки: game-card, badge и button.
+        </p>
+      </div>
+
+      <div class="games-preview__grid">
+        <article class="game-card">
+          <div class="game-card__icon">🎰</div>
+          <h3 class="game-card__title">Slot Fortune</h3>
+          <p class="game-card__text">Классический слот с барабанами, символами удачи и учебной механикой.</p>
+          <span class="game-card__badge badge">Слоты</span>
+        </article>
+
+        <article class="game-card game-card--highlight">
+          <div class="game-card__icon">🃏</div>
+          <h3 class="game-card__title">Blackjack Night</h3>
+          <p class="game-card__text">Карточная игра, оформленная в темном премиальном стиле.</p>
+          <span class="game-card__badge badge badge--gold">Карты</span>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card__icon">🎲</div>
+          <h3 class="game-card__title">Dice Rush</h3>
+          <p class="game-card__text">Демо-игра с кубиками, созданная только для визуального примера.</p>
+          <span class="game-card__badge badge">Dice</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Экран 3: правила и ответственная игра -->
+    <section class="responsible section section--screen">
+      <div class="responsible__content">
+        <p class="section__label">Важно</p>
+        <h2 class="section__title">Ответственная игра</h2>
+        <p class="section__text">
+          Сайт сделан как учебный проект. Он не принимает платежи,
+          не предлагает реальные выигрыши и не является настоящим онлайн-казино.
+        </p>
+
+        <ul class="responsible__list">
+          <li class="responsible__item">Контент предназначен только для пользователей 18+.</li>
+          <li class="responsible__item">Все бонусы и игры являются демонстрационными.</li>
+        </ul>
+      </div>
+
+      <aside class="responsible__panel info-panel">
+        <h3 class="info-panel__title">Структура сайта</h3>
+        <p class="info-panel__text">Проект состоит из трех страниц:</p>
+        <ol class="info-panel__list">
+          <li class="info-panel__item">Главная страница</li>
+          <li class="info-panel__item">Страница игр</li>
+          <li class="info-panel__item">Страница бонусов</li>
+        </ol>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__text">© 2026 Royal Ace Casino. Учебный проект по БЭМ. 18+</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Ace Casino — Игры</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page">
+  <header class="header">
+    <div class="header__container">
+      <a class="header__logo" href="index.html">Royal Ace</a>
+
+      <nav class="header__nav nav">
+        <a class="nav__link" href="index.html">Главная</a>
+        <a class="nav__link nav__link--active" href="games.html">Игры</a>
+        <a class="nav__link" href="bonuses.html">Бонусы</a>
+      </nav>
+
+      <a class="header__button button button--small" href="bonuses.html">18+</a>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="page-hero section">
+      <p class="page-hero__label">Каталог</p>
+      <h1 class="page-hero__title">Демо-игры казино</h1>
+      <p class="page-hero__text">
+        Эта страница показывает, как можно оформить каталог игр с помощью независимых БЭМ-блоков.
+      </p>
+    </section>
+
+    <section class="catalog section">
+      <div class="catalog__grid">
+        <article class="game-card">
+          <div class="game-card__icon">🎰</div>
+          <h2 class="game-card__title">Slot Fortune</h2>
+          <p class="game-card__text">Демо-слот с яркими символами и простой карточкой описания.</p>
+          <button class="game-card__button button button--small js-demo-button" type="button">Демо</button>
+        </article>
+
+        <article class="game-card game-card--highlight">
+          <div class="game-card__icon">🃏</div>
+          <h2 class="game-card__title">Blackjack Night</h2>
+          <p class="game-card__text">Визуальная карточная игра без реальных ставок и платежей.</p>
+          <button class="game-card__button button button--small js-demo-button" type="button">Демо</button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card__icon">🎲</div>
+          <h2 class="game-card__title">Dice Rush</h2>
+          <p class="game-card__text">Учебный пример игры с кубиками в стиле казино.</p>
+          <button class="game-card__button button button--small js-demo-button" type="button">Демо</button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card__icon">💎</div>
+          <h2 class="game-card__title">Diamond Spin</h2>
+          <p class="game-card__text">Карточка премиальной игры с декоративным оформлением.</p>
+          <button class="game-card__button button button--small js-demo-button" type="button">Демо</button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card__icon">🍒</div>
+          <h2 class="game-card__title">Cherry Win</h2>
+          <p class="game-card__text">Классический слот с фруктовой тематикой.</p>
+          <button class="game-card__button button button--small js-demo-button" type="button">Демо</button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card__icon">♣</div>
+          <h2 class="game-card__title">Poker Club</h2>
+          <p class="game-card__text">Демо-карточка для покерной игры.</p>
+          <button class="game-card__button button button--small js-demo-button" type="button">Демо</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal modal--hidden" id="demo-modal">
+    <div class="modal__box">
+      <button class="modal__close" type="button" id="modal-close">×</button>
+      <h2 class="modal__title">Демо-режим</h2>
+      <p class="modal__text">
+        Это учебный сайт. Игры не запускаются и не используют реальные деньги.
+      </p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p class="footer__text">© 2026 Royal Ace Casino. Учебный проект по БЭМ. 18+</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
